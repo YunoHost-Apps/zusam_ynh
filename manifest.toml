@@ -7,7 +7,7 @@ name = "Zusam"
 description.en = "Truly private space for you and your friends"
 description.fr = "Espace entièrement privé pour vous et vos amis"
 
-version = "0.6.1~ynh1"
+version = "0.6.2~ynh1"
 
 maintainers = ["Papa Dragon"]
 
@@ -67,8 +67,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/zusam/zusam/archive/refs/tags/0.6.1.tar.gz"
-    sha256 = "2165a677f8d29e5eae7788024915d6d811f49b6831cfb8b48be24c0c2cae3c60"
+    url = "https://github.com/zusam/zusam/archive/refs/tags/0.6.2.tar.gz"
+    sha256 = "6e65294dc767b194bfff4cac04309af16a0b1990a57195a4a67769b53e7a097b"
 
     autoupdate.strategy = "latest_github_release"
 
